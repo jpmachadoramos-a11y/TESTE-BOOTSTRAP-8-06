@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Teste de bootstrap</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="css/style.css"/>
+  </head>
+  <body>
+    <div class="container-fluid">
+        <!--Aqui começa a linha 01 que é a barra de navegação-->
+        <header class="row linha-roxa">
+            <div class="col-12">
+                <nav class="navbar navbar-expand-lg">
+                    <div class="container-fluid">
+                        <a class="navbar-brand" href="#">
+                            <img src="imagens/Bootstrap_logo.svg.png" alt="logo do bootstrap" title="logo do bootstrap"/>
+                        </a>
+                        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                        </button>
+                        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">Docs</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">Examples</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">Icons</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">Blog</a>
+                            </li>
+                        </ul>
+                        <form class="d-flex" role="search">
+                            <input class="form-control me-2" type="search" placeholder="digite..." aria-label="Search"/>
+                            <button class="btn botao-roxo" type="submit">Buscar</button>
+                        </form>
+                        <nav>
+                            <ul class="lado-a-lado">
+                                <li>Icone do Git</li>
+                                <li>Icone do X</li>
+                            </ul>
+                        </nav>
+                        </div>
+                    </div>
+                </nav>
+            </div>
+        </header>
+        <!--AQUI COMEÇA A SEGUNDA LINHA - BOTÃO -->
+        <div class="row py-4">
+            <div class="col-12 d-flex justify-content-center">
+                <button type="button" class="btn btn-warning borda-redonda">Get security updates for Bootstrap 3 & 4</button>
+            </div>
+        </div>
+        <!--AQUI COMEÇA A TERCEIRA LINHA - CARD GRANDÃO COM LOGO DO BOOTSTRAP -->
+        <section class="row py-4">
+            <div class="col-12">
+                <div class="card card-menor">
+                    <img src="imagens/Bootstrap_logo.svg.png" class="card-img-top img-130" alt="logo do boostrap roxa">
+                    <div class="card-body">
+                        <h5 class="card-title h5-grande">Build fast, responsive sites with Bootstrap</h5>
+                        <p class="card-text text-secondary">Powerful, extensible, and feature-packed frontend toolkit. Build and customize with Sass, utilize prebuilt grid system and components, and bring projects to life with powerful JavaScript plugins.</p>
+                        <div class="botoes d-flex justify-content-center">
+                        <a href="#" class="btn botao-roxo">Botão cinza</a>
+                        <a href="#" class="btn botao-roxo ms-2">Read the docs</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!--AQUI COMEÇA A QUARTA LINHA - CARDS DIVIDINDO A LINHA -->
+        <section class="row py-4">
+            <article class="col-12 col-md-6">
+                <div class="card">
+                    <img src="imagens/icon-box.png" class="card-img-top img-icone" alt="lalala">
+                    <div class="card-body">
+                        <h5 class="card-title">Install via package manager</h5>
+                        <p class="card-text">Install Bootstrap’s source Sass and JavaScript files via npm, RubyGems, Composer, or Meteor. Package-managed installs don’t include documentation or our full build scripts. You can also use any demo from our Examples repo to quickly jumpstart Bootstrap projects.</p>
+                    </div>
+                </div>
+            </article>
+            <article class="col-12 col-md-6">
+                <div class="card">
+                    <img src="imagens/icon-web.png" class="card-img-top img-icone" alt="lalala">
+                    <div class="card-body">
+                        <h5 class="card-title">Include via CDN</h5>
+                        <p class="card-text">When you only need to include Bootstrap’s compiled CSS or JS, you can use jsDelivr. See it in action with our simple quick start, or browse the examples to jumpstart your next project. You can also choose to include Popper and our JS separately.</p>
+                    </div>
+                </div>
+            </article>
+        </section>
+    </div>
+
+
+
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  </body>
+</html>
